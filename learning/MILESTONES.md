@@ -345,11 +345,11 @@ The single educational anchor is Bartlett, Rudolph and Spekkens's review of quan
 
 **Central question.** What changes when a reported sign can be wrong?
 
-**Understanding target.** Track the probability of an incorrect sign, the probability of an inconclusive report, and the requirement that the conclusive output reference match its input. Identify which branches must satisfy a stated return theorem.
+**Understanding target.** Identify why requiring exact return on every reported sign removes information from a mandatory label. Trace how the charge-shift Gram bounds imply a leading inconclusive threshold when asymptotically small wrong-label probability is allowed.
 
 **Prerequisites.** [M10](#m10-three-possible-reports), [M21](#m21-clip-the-residual-overlap), [M26](#m26-coherent-return-by-charge-transfer), [M27](#m27-return-at-the-zero-error-endpoint).
 
-**Conceptual connection.** The disposable frontier and an exact-return performance theorem solve distinct contracts even if they share the same source and symmetry.
+**Conceptual connection.** A wrong label that still returns the reference has an extra coherence constraint. At the disposable error scale, it does little to reduce the leading inconclusive cost.
 
 **Canonical sources.** [Exact return](../science/exact-return.md) · [Finite frontier](../science/finite-frontier.md) · [Model](../science/model.md)
 

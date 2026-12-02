@@ -12,7 +12,7 @@ Sentís, Bagan, Calsamiglia and Muñoz-Tapia solve multicopy programmable discri
 
 ## Error and inconclusive probability
 
-Bagan and coauthors derive minimum error at fixed inconclusive probability for two pure states. This supplies the normalized decision rule inside a populated charge block. The [finite optimization](../science/finite-frontier.md) accounts for the sector probabilities and optimizes the inconclusive allocation and reference together. In the [fixed-span limit](../science/asymptotic-frontier.md), the Krawtchouk-to-Hermite polynomial limit is a standard ingredient. The constraint on the leading polynomial coefficient and the simultaneous optimization over the reference and rejection are derived here. [Bagan et al., two pure states](https://doi.org/10.1103/PhysRevA.86.040303) · [NIST DLMF §18.21](https://dlmf.nist.gov/18.21)
+Bagan and coauthors derive minimum error at fixed inconclusive probability for two pure states. This supplies the normalized decision rule inside a populated charge block. The [finite optimization](../science/finite-frontier.md) accounts for the sector probabilities and optimizes the inconclusive allocation and reference together. In the [fixed-span limit](../science/asymptotic-frontier.md), the Krawtchouk-to-Hermite polynomial limit is a standard ingredient. The constraint on the leading polynomial coefficient and the simultaneous optimization over the reference and rejection are derived here. [Bagan et al., two pure states](https://doi.org/10.1103/PhysRevA.86.040303) · [Minabutdinov, §1](https://arxiv.org/pdf/1508.07421)
 
 ## Returning the reference
 
