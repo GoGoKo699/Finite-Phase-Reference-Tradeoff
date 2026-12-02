@@ -1,0 +1,47 @@
+# Finite Phase Reference Tradeoff
+
+This project studies equal-prior discrimination of a common equatorial sign
+from N identical signal qubits and one supplied charge-span-M quantum reference.
+All inputs share the same unknown phase. The receiver has invariant collective
+access and may report either sign or an inconclusive flag.
+
+## Scientific questions
+
+- Input states, symmetry, resources, and performance conventions: science/model.md
+- Optimal finite error-versus-rejection rule with a disposable reference:
+  science/finite-frontier.md
+- Fixed-span many-signal limit and the Gaussian variational frontier:
+  science/asymptotic-frontier.md
+- Two-qubit optimal profile and comparison against all separable references:
+  science/two-qubit-reference.md
+- Finite charge-shift programs and exact return on reported outcomes:
+  science/exact-return.md
+- Attribution and nearby tasks: references/RELATED_WORK.md
+- Citation metadata: references/references.bib
+
+## Reader routes
+
+- Understand the mechanism: read README.md and science/model.md.
+  Then follow learning/WORKED_EXAMPLE.md through a four-signal example.
+- Study the project: use learning/BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md and
+  learning/MILESTONES.md. The latter is the shared M01–M30 understanding map.
+- Inspect a theorem: begin with the model, then follow the relevant science
+  page. The scientific pages give the exact statements and proofs.
+- Reproduce finite ingredients: follow verification/README.md and run
+  python3 verification/check_tradeoff.py.
+
+## Scientific distinctions
+
+- A common phase average preserves coherence within total-charge sectors.
+  Independent phase averages change the supplied states.
+- M is support span in integer charge and stays fixed as N grows.
+  The reference probabilities can depend on N.
+- Wrong-label and inconclusive probabilities are unconditional per attempt.
+- The disposable receiver can record total charge. A returned reference
+  requires coherence between charge levels on the conclusive branch.
+- The two-qubit entanglement benchmark concerns zero wrong labels. The balanced
+  product reference already attains the leading mandatory-label optimum.
+- The exact-return zero-error leading coefficient concerns many signals at a
+  fixed span. The growing-span, fixed-signal limit is treated in related work.
+- Finite checks verify specified cases and algebraic identities. Use the
+  proofs for general and asymptotic claims.
