@@ -89,14 +89,14 @@ Let $`E`$ and $`Q`$ denote the unconditional error and abstention probabilities.
 \le 2\sqrt{E_\ell U_\ell}.
 ```
 
-The inequality comes from the determinant bound on each label's positive semidefinite Gram matrix. The real off-diagonal follows because label exchange conjugates the symmetric off-diagonal entries. The total residual block constraint yields $`w_t-(U*q)_t\ge |c_t-(v*q)_t|`$. On summing and testing against $`\operatorname{sgn}(c_t)`$ with $`\operatorname{sgn}(0)=0`$,
+The inequality comes from the determinant bound on each label's positive semidefinite Gram matrix. The real off-diagonal follows because label exchange conjugates the symmetric off-diagonal entries. The total residual block constraint yields $`w_t-(U*q)_t\ge |c_t-(v*q)_t|`$. On summing and testing against $`\mathrm{sgn}(c_t)`$ with $`\mathrm{sgn}(0)=0`$,
 
 ```math
 Q\ge\sum_t |c_t|
 -
 \left|\sum_\ell (-1)^\ell v_\ell
   \sum_{j=0}^{M} q_j(-1)^j
-   \operatorname{sgn}\!\left((-1)^{\ell+j}c_{\ell+j}\right)
+   \mathrm{sgn}\!\left((-1)^{\ell+j}c_{\ell+j}\right)
 \right|.
 ```
 
@@ -110,6 +110,6 @@ Since $`\sum_t|c_t|`$ is the optimal disposable zero-error abstention for that t
 Q\ge (C_M-o(1))\,n^{-M/2}.
 ```
 
-Thus if a fixed scaled budget $`f<C_M`$ is imposed as $`Q\le f n^{-M/2}`$, no sequence of exact-return receivers keeps $`n^M E`$ bounded. Every fixed $`f>C_M`$ permits zero error for all sufficiently large $`N`$ by the explicit return construction. This threshold statement leaves the finite corrections at $`f=C_M`$ open. It uses the contract that a wrong conclusive label returns the same pure reference as a correct label.
+Thus if a fixed scaled budget $`f\lt C_M`$ is imposed as $`Q\le f n^{-M/2}`$, no sequence of exact-return receivers keeps $`n^M E`$ bounded. Every fixed $`f\gt C_M`$ permits zero error for all sufficiently large $`N`$ by the explicit return construction. This threshold statement leaves the finite corrections at $`f=C_M`$ open. It uses the contract that a wrong conclusive label returns the same pure reference as a correct label.
 
 [Model](model.md) · [Disposable frontier](asymptotic-frontier.md) · [Two-qubit benchmark](two-qubit-reference.md)

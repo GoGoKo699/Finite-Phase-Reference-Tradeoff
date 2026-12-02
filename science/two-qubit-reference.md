@@ -72,7 +72,7 @@ y=\frac{u+v}{2},\qquad d^2=1+\frac{(u-v)^2}{4}\ge1 .
 
 Every fixed real pair $`u,v`$ is physically approximable by these biases. The product constant is therefore the minimum of $`\mathbb E|(Z+y)^2-d^2|`$ over real $`y`$ and $`d\ge1`$.
 
-By symmetry it suffices to take $`y\ge0`$. For fixed $`y`$, write $`d(y)^2`$ for the larger of 1 and the median of $`(Z+y)^2`$. Let $`P(y,d)=\Pr(|Z+y|<d)`$. The derivative of the minimized objective in $`y`$ equals
+By symmetry it suffices to take $`y\ge0`$. For fixed $`y`$, write $`d(y)^2`$ for the larger of 1 and the median of $`(Z+y)^2`$. Let $`P(y,d)=\Pr(|Z+y|\lt d)`$. The derivative of the minimized objective in $`y`$ equals
 
 ```math
 2y\bigl(1-2P(y,d)\bigr)
