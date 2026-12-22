@@ -1,4 +1,4 @@
-# Phase readout with a fixed charge span
+# Phase readout with a finite charge span
 
 A source encodes one sign in a batch of equatorial qubits. It supplies one physical phase reference of bounded charge span. We ask how many inconclusive or wrong answers this restriction forces, and how often a conclusive answer can leave the reference intact.
 
@@ -39,7 +39,7 @@ The normalized overlap of a nonempty sector is $`c_t/w_t`$. Disposable measureme
 
 Allowing mixed references or degeneracy within a charge does not improve the disposable optimum. Purify a mixed reference with a neutral auxiliary system. Ignoring it reproduces the original score. The resulting pure vector has only one occupied vector per charge, so a charge-preserving isometry identifies its support with a pure ladder of the same span. The exact-return theorems concern the pure-reference contract defined above.
 
-At $`M=0`$ the two inputs are collinear in each sector. A mandatory answer has error $`1/2`$ for every $`N`$. The scaled theorems assume $`M\ge1`$ and take $`N\to\infty`$ at fixed $`M`$.
+At $`M=0`$ the two inputs are collinear in each sector. A mandatory answer has error $`1/2`$ for every $`N`$. The Gaussian limits assume $`M\ge1`$ and take $`N\to\infty`$ at fixed $`M`$.
 
 ## Reading the results
 
@@ -47,6 +47,7 @@ At $`M=0`$ the two inputs are collinear in each sector. A mandatory answer has e
 2. [Fixed-span asymptotics](asymptotic-frontier.md) gives the limiting frontier and optimal endpoint laws.
 3. [Two-qubit reference](two-qubit-reference.md) compares the entangled and separable preparations.
 4. [Exact return](exact-return.md) constructs the preserving instrument and gives the obstruction for receivers that allow wrong answers.
+5. [Equal signal count and span](diagonal.md) treats the zero-error case $`M=N`$. Here the polynomial degree grows along with the charge grid.
 
 Perfect alignment within a batch is an input promise. An unobserved relative offset with positive continuous density on an interval makes the two sector mixtures have identical support. This follows from linear independence of the distinct charge frequencies on the interval. Such a model has no conclusive zero-error outcomes.
 

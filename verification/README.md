@@ -6,6 +6,16 @@ From the repository root, run the standard-library verifier with Python 3.
 python3 verification/check_tradeoff.py
 ```
 
+For equal signal count and span, also run
+
+```sh
+python3 verification/check_diagonal.py
+```
+
+This standard-library check tests the [grid argument](../science/diagonal.md), the four-copy values and the finite identities used in the energy estimate. The asymptotic claim follows from the proof. The [return calculation](https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/main/verification/README.md) provides a separate exact check of the unrestricted four-copy converse.
+
+## Fixed-span checks
+
 The verifier uses exact rational arithmetic for the finite charge identities and return constraints. It uses double precision for measurement probabilities, one-dimensional convex minimization, and Gaussian constants.
 
 | Check | What is reproduced |

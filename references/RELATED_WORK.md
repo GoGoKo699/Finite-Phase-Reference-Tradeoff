@@ -20,4 +20,12 @@ Bagan and coauthors derive minimum error at fixed inconclusive probability for t
 
 Bartlett, Rudolph, Spekkens and Turner study the cumulative degradation of a directional reference through repeated measurement. Lostaglio and Müller prove finite-dimensional constraints on broadcasting asymmetry. In this phase-readout task the label is an invariant classical record, the incoming batch already carries phase coherence, and the zero-error return guarantee is conditional on the outcome. [Reference degradation](https://doi.org/10.1088/1367-2630/8/4/058) · [No-broadcasting of asymmetry](https://doi.org/10.1103/PhysRevLett.123.020403)
 
+## Equal signal count and charge span
+
+The [disposable analysis](../science/diagonal.md) uses polynomial alternation, divided differences and discrete orthogonality. The steps specific to this receiver are realizing an extremal signed difference by a physical profile and bounding the optimum uniformly as the polynomial degree grows. The fixed-span Gaussian limit gives no uniform estimate in this regime.
+
+Quantum Heralded Phase Reference uses the same explicit weights to build a [coherent return receiver](https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/90599f047c68be6896d33b8a726118c2b12b034b/science/diagonal-return.md) with [uniform estimates on the token polynomial](https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/90599f047c68be6896d33b8a726118c2b12b034b/science/token-polynomial.md). Its [four-copy converse](https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/90599f047c68be6896d33b8a726118c2b12b034b/science/four-copy.md) optimizes over asymmetric choices as well. The lower bound here applies before choosing the disposable token, so the combined ratio compares separately optimized receivers.
+
+The [pure-catalyst result of van Luijk, Werner and Wilming](https://arxiv.org/pdf/2301.09877) concerns unconditional return. Here each conclusive sign must restore the original pure reference, and abstention may consume it.
+
 See the [bibliography](references.bib) for structured citation metadata.

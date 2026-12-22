@@ -30,3 +30,9 @@ Joint charge fluctuates on a scale of $`\sqrt N`$. The proof converts a fixed-le
 The return contract concerns the original reference state, including coherence between its charge levels. A conserving instrument can send input total charge $`t`$ to output charge $`t-k`$ while a definite-charge environment carries $`k`$. Coherent amplitudes from different input sectors must contribute to the same successful branch at that fixed shift. The finite return analysis uses this constraint to test whether successful outcomes can reconstruct the original profile. [Exact return](../science/exact-return.md)
 
 The review supplies the symmetry framework, the relational interpretation and the physical importance of reference degradation. The charge-block optimization, the fixed-span Gaussian frontier, and the comparison of bounded reference profiles are developed in the linked science pages. Follow the [30 milestones](MILESTONES.md) for their dependencies or the [four-signal example](WORKED_EXAMPLE.md) for an explicit calculation.
+
+## When the reference grows with the batch
+
+Keep the common phase average from Section II.B of the review. Now use four signals and a reference on charges zero through four. The total charge runs from zero to eight. A disposable receiver can spend the smaller parity contribution separately in each block. A preserving receiver must also reproduce the original charge probabilities at every successful shift. That requirement couples the blocks.
+
+The [equal-growth calculation](../science/diagonal.md) starts with this same distinction. As both resources grow, the number of differences grows too. The useful polynomial now lives on the whole grid of integer charges. Check how the bound on its values applies to every token, even though one particular token supplies the matching construction.
