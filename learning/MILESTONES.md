@@ -11,7 +11,7 @@ The single educational anchor is Bartlett, Rudolph and Spekkens's review of quan
 | M13–M15 | Weighted binary decisions and finite joint optimization |
 | M16–M23 | Polynomial coordinates and the Gaussian frontier |
 | M24–M25 | Median optimization and two-qubit separability |
-| M26–M30 | Coherent return, scope and synthesis |
+| M26–M30 | Coherent return, equal growth and synthesis |
 
 ## Phase I · Background and preliminaries
 
@@ -355,24 +355,24 @@ The single educational anchor is Bartlett, Rudolph and Spekkens's review of quan
 
 ### M29 Read the evidence and model limits
 
-**Central question.** Which assumptions carry the claims, and which calculations are reproducible?
+**Central question.** What changes if the reference span equals the signal count?
 
-**Understanding target.** Connect the ideal common phase, pure data inputs, fixed span, invariant access, and per-attempt accounting to the exact statements. Distinguish finite checks from the analytic converse and achievability.
+**Understanding target.** Use the fourth difference and a bounded grid polynomial to certify disposable failure $`1/21`$ at four signals and span four. For growing equal resources, explain how the discrete Gram polynomial gives a trial profile and how an adjacent-value bound gives a converse for all profiles.
 
 **Prerequisites.** [M12](#m12-the-complete-fixed-span-model), [M15](#m15-optimize-the-finite-reference-too), [M20](#m20-control-optimizing-sequences), [M25](#m25-the-separable-reference-constraint), [M27](#m27-return-at-the-zero-error-endpoint), [M28](#m28-compare-the-return-contracts).
 
-**Conceptual connection.** The literature and checks clarify why a different limiting order, a phase mismatch, or another resource bound changes the question.
+**Conceptual connection.** The fixed-degree Gaussian limit no longer applies. The grid converse and a coherent return construction bound the optimized failure ratio without assuming that the same profile minimizes both costs.
 
-**Canonical sources.** [Related work](../references/RELATED_WORK.md) · [Model](../science/model.md) · [Finite checks](../verification/README.md) · [Exact return](../science/exact-return.md)
+**Canonical sources.** [Growing count and span](../science/diagonal.md) · [Worked example](WORKED_EXAMPLE.md) · [Finite checks](../verification/README.md) · [Exact return](../science/exact-return.md)
 
 ### M30 The complete scientific story
 
 **Central question.** How do symmetry, reference design, and the return contract determine what can be reported?
 
-**Understanding target.** Join the charge-block description, the Gaussian frontier, the two-qubit entanglement result, and the coherent-return theorem. State the inputs, resources and output contract for each comparison.
+**Understanding target.** Join the charge-block description, the Gaussian frontier, the two-qubit entanglement result, and the coherent-return theorem. State what is held fixed in each limit and distinguish equality of leading constants from a bounded ratio when both resources grow.
 
 **Prerequisites.** [M12](#m12-the-complete-fixed-span-model), [M22](#m22-mandatory-labels-and-the-squared-norm), [M23](#m23-zero-wrong-labels-and-the-absolute-norm), [M25](#m25-the-separable-reference-constraint), [M27](#m27-return-at-the-zero-error-endpoint), [M28](#m28-compare-the-return-contracts), [M29](#m29-read-the-evidence-and-model-limits).
 
 **Conceptual connection.** The same finite coherence resource supports different optimal designs depending on whether wrong, inconclusive, or reference-consuming outcomes are permitted.
 
-**Canonical sources.** [Model](../science/model.md) · [Asymptotic frontier](../science/asymptotic-frontier.md) · [Two-qubit reference](../science/two-qubit-reference.md) · [Exact return](../science/exact-return.md)
+**Canonical sources.** [Model](../science/model.md) · [Asymptotic frontier](../science/asymptotic-frontier.md) · [Two-qubit reference](../science/two-qubit-reference.md) · [Exact return](../science/exact-return.md) · [Equal growth](../science/diagonal.md)

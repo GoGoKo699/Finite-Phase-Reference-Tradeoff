@@ -55,4 +55,10 @@ The reflected sectors give the same bounds and the endpoints are automatic. The 
 
 The [exact return theorem](../science/exact-return.md) controls the cost as the number of signals grows. The fixed four-signal cost and the large-batch leading coefficient answer different questions.
 
+## What changes with two more reference charges?
+
+Keep four signals and enlarge the reference span from two to four. The [equal-growth calculation](../science/diagonal.md) gives the unique disposable weights $`(9,20,26,20,9)/84`$. Their fourth differences have only five nonzero entries. Their absolute sum is $`64/84`$, so the binomial normalization gives $`64/(84\cdot16)=1/21`$.
+
+With these weights fixed, the best return failure is $`4/39`$. A different profile, $`(3,8,10,8,3)/32`$, reaches $`1/15`$. The [full return optimization](https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/main/science/four-copy.md) lowers this further to $`0.06367065409\ldots`$. The earlier calculation at span two illustrates a fixed token. Here the question compares the best tokens under two different contracts.
+
 [Model](../science/model.md) · [Finite decision rule](../science/finite-frontier.md) · [Learning map](MILESTONES.md)
