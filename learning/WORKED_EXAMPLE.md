@@ -61,4 +61,23 @@ Keep four signals and enlarge the reference span from two to four. The [equal-gr
 
 With these weights fixed, the best return failure is $`4/39`$. A different profile, $`(3,8,10,8,3)/32`$, reaches $`1/15`$. The [full return optimization](https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/main/science/four-copy.md) lowers this further to $`0.06367065409\ldots`$. The earlier calculation at span two illustrates a fixed token. Here the question compares the best tokens under two different contracts.
 
+## Why combine two factors?
+
+Now take nine identical signals and nine reference qubits. We want the [explicit profile](../science/preparation-depth.md) that works at every size. Its charge polynomial has four conjugate root pairs and a single root at $`-1`$. The tempting plan is to prepare four pairs and a single.
+
+One quadratic factor has coefficients approximately $`(1,-0.07082809,1)`$. Its middle entry cannot represent a probability. There is an exact check for the sign. Take the [monic recurrence](../science/preparation-depth.md#where-the-roots-lie) with $`N=M=9`$. At $`x=1/\sqrt2`$ it gives $`P_9(x)/x^9=-5/544`$. Since the polynomial is monic, it has a larger root $`u`$. The associated quadratic has middle coefficient $`2-4u^2\lt0`$.
+
+Multiply that quadratic by the factor with the largest positive middle coefficient. All five resulting coefficients are nonnegative. Normalizing each finished factor gives the following block probabilities, listed in increasing charge and rounded for display.
+
+| Group | Probabilities |
+| --- | --- |
+| One qubit | 0.5, 0.5 |
+| Four qubits | 0.13444304, 0.23994869, 0.25121653, 0.23994869, 0.13444304 |
+| Two qubits | 0.35982158, 0.28035683, 0.35982158 |
+| Two qubits | 0.29102898, 0.41794204, 0.29102898 |
+
+In each block choose one basis vector of each charge and use the square roots of the exact probabilities as amplitudes. The probabilities of the total charge are the convolution of the four lists. With the exact factors the [sector rule](../science/finite-frontier.md) gives abstention $`389/618240`$. Independent balanced qubits give $`1/512`$.
+
+This illustrates a construction at nine qubits. The claim that triples lose an exponential factor concerns growing registers and uses a [converse for all profiles](../science/root-distribution.md). See the [verification guide](../verification/README.md) for the recurrence and reconstruction checks.
+
 [Model](../science/model.md) · [Finite decision rule](../science/finite-frontier.md) · [Learning map](MILESTONES.md)

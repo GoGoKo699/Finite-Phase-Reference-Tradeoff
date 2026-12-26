@@ -1,6 +1,6 @@
 # Project understanding map
 
-The first 12 milestones build the common-phase decision model. The remaining 18 develop the finite and asymptotic tradeoffs, the two-qubit test of separability, and the effect of exact reference return. The map starts with individual state components and ends with the consequences of changing the receiver contract.
+The first 12 milestones build the common-phase decision model. The remaining 18 develop the finite and asymptotic tradeoffs, the role of entanglement in preparing a reference, and the effect of exact reference return. The map starts with individual state components and ends by combining the preparation and receiver constraints.
 
 The single educational anchor is Bartlett, Rudolph and Spekkens's review of quantum reference frames. The [bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md) identifies the relevant sections and maps their notation to this project. The [four-signal example](WORKED_EXAMPLE.md) shows how the exact finite expressions determine a receiver.
 
@@ -11,7 +11,8 @@ The single educational anchor is Bartlett, Rudolph and Spekkens's review of quan
 | M13–M15 | Weighted binary decisions and finite joint optimization |
 | M16–M23 | Polynomial coordinates and the Gaussian frontier |
 | M24–M25 | Median optimization and two-qubit separability |
-| M26–M30 | Coherent return, equal growth and synthesis |
+| M26–M28 | Coherent return and the constraints on each label |
+| M29–M30 | Growing registers, entanglement depth and synthesis |
 
 ## Phase I · Background and preliminaries
 
@@ -313,9 +314,9 @@ The single educational anchor is Bartlett, Rudolph and Spekkens's review of quan
 
 **Prerequisites.** [M22](#m22-mandatory-labels-and-the-squared-norm), [M23](#m23-zero-wrong-labels-and-the-absolute-norm), [M24](#m24-two-qubits-and-the-median).
 
-**Conceptual connection.** The separable family excludes the absolute-norm minimizing quadratic while it contains the squared-norm optimum.
+**Conceptual connection.** The separable family excludes the absolute-norm minimizing quadratic while it contains the squared-norm optimum. For more qubits the allowed group size similarly restricts the factors of the charge probability polynomial.
 
-**Canonical sources.** [Two-qubit reference](../science/two-qubit-reference.md)
+**Canonical sources.** [Two-qubit reference](../science/two-qubit-reference.md) · [Block polynomials](../science/preparation-depth.md#from-a-block-state-to-a-polynomial)
 
 ### M26 Coherent return by charge transfer
 
@@ -355,24 +356,24 @@ The single educational anchor is Bartlett, Rudolph and Spekkens's review of quan
 
 ### M29 Read the evidence and model limits
 
-**Central question.** What changes if the reference span equals the signal count?
+**Central question.** What changes when the reference span grows in proportion to the signal count?
 
-**Understanding target.** Use the fourth difference and a bounded grid polynomial to certify disposable failure $`1/21`$ at four signals and span four. For growing equal resources, explain how the discrete Gram polynomial gives a trial profile and how an adjacent-value bound gives a converse for all profiles.
+**Understanding target.** Use the fourth difference and a bounded grid polynomial to certify disposable failure $`1/21`$ at four signals and span four. Explain how the discrete Gram polynomial gives a profile at a fixed signal ratio and how the adjacent-value estimate bounds every profile. Trace the physical pairing of two quadratic factors when one has a negative coefficient.
 
 **Prerequisites.** [M12](#m12-the-complete-fixed-span-model), [M15](#m15-optimize-the-finite-reference-too), [M20](#m20-control-optimizing-sequences), [M25](#m25-the-separable-reference-constraint), [M27](#m27-return-at-the-zero-error-endpoint), [M28](#m28-compare-the-return-contracts).
 
-**Conceptual connection.** The fixed-degree Gaussian limit no longer applies. The grid converse and a coherent return construction bound the optimized failure ratio without assuming that the same profile minimizes both costs.
+**Conceptual connection.** The fixed-degree Gaussian limit no longer applies. The grid bound fixes the optimal rate, and the root distribution forces a minimum group size for any preparation reaching it.
 
-**Canonical sources.** [Growing count and span](../science/diagonal.md) · [Worked example](WORKED_EXAMPLE.md) · [Finite checks](../verification/README.md) · [Exact return](../science/exact-return.md)
+**Canonical sources.** [Equal growth](../science/diagonal.md) · [Proportional growth](../science/proportional-growth.md) · [Root distribution](../science/root-distribution.md) · [Worked examples](WORKED_EXAMPLE.md) · [Finite checks](../verification/README.md)
 
 ### M30 The complete scientific story
 
 **Central question.** How do symmetry, reference design, and the return contract determine what can be reported?
 
-**Understanding target.** Join the charge-block description, the Gaussian frontier, the two-qubit entanglement result, and the coherent-return theorem. State what is held fixed in each limit and distinguish equality of leading constants from a bounded ratio when both resources grow.
+**Understanding target.** Join the charge-block description, the Gaussian frontier, the two-qubit entanglement result and the coherent-return theorem. Explain why triples cannot replace four-qubit groups at equal sizes and why pairs suffice at a sufficiently large signal ratio. State what is held fixed in each limit and distinguish equality of leading constants from a bounded ratio when both resources grow.
 
 **Prerequisites.** [M12](#m12-the-complete-fixed-span-model), [M22](#m22-mandatory-labels-and-the-squared-norm), [M23](#m23-zero-wrong-labels-and-the-absolute-norm), [M25](#m25-the-separable-reference-constraint), [M27](#m27-return-at-the-zero-error-endpoint), [M28](#m28-compare-the-return-contracts), [M29](#m29-read-the-evidence-and-model-limits).
 
 **Conceptual connection.** The same finite coherence resource supports different optimal designs depending on whether wrong, inconclusive, or reference-consuming outcomes are permitted.
 
-**Canonical sources.** [Model](../science/model.md) · [Asymptotic frontier](../science/asymptotic-frontier.md) · [Two-qubit reference](../science/two-qubit-reference.md) · [Exact return](../science/exact-return.md) · [Equal growth](../science/diagonal.md)
+**Canonical sources.** [Model](../science/model.md) · [Asymptotic frontier](../science/asymptotic-frontier.md) · [Two-qubit reference](../science/two-qubit-reference.md) · [Exact return](../science/exact-return.md) · [Equal growth](../science/diagonal.md) · [Preparation threshold](../science/preparation-depth.md)
