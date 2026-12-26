@@ -29,3 +29,10 @@ Quantum Heralded Phase Reference uses the same explicit weights to build a [cohe
 The [pure-catalyst result of van Luijk, Werner and Wilming](https://arxiv.org/pdf/2301.09877) concerns unconditional return. Here each conclusive sign must restore the original pure reference, and abstention may consume it.
 
 See the [bibliography](references.bib) for structured citation metadata.
+## Entanglement depth of the input reference
+
+Sørensen and Mølmer use entanglement depth to quantify the size of the particle groups needed to prepare a state, and infer it from spin squeezing. Here the observable cost is the minimum unconditional abstention of an invariant sign measurement. The preparation limit applies to the input qubits at a fixed common phase. The receiver may act on the complete system. [Primary paper, p. 4](https://arxiv.org/pdf/quant-ph/0011035#page=4)
+
+The [proportional growth analysis](../science/proportional-growth.md) extends the [equal-size Gram bound](../science/diagonal.md) by keeping the difference order separate from the grid length. Quantum Heralded Phase Reference uses the [Gegenbauer representation](https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/3a7d97c1428b28e1420b6f79d61d3b712fb67bf6/science/token-polynomial.md) to control exact polynomial division on the diagonal. The [block construction](../science/preparation-depth.md) uses the representation to group roots into factors with nonnegative charge probabilities. The [converse](../science/root-distribution.md) instead starts from an arbitrary probability polynomial and forces a limiting distribution by averaging its logarithm. These arguments determine the minimum entangled group size and the fraction of qubits that need quartets.
+
+The classical identities used here include the [Gegenbauer generating function](https://dlmf.nist.gov/18.12), [three-term recurrence](https://dlmf.nist.gov/18.9) and [differential equation](https://dlmf.nist.gov/18.8). The proofs give the comparison between zero spacings and the logarithmic Fourier calculation explicitly.

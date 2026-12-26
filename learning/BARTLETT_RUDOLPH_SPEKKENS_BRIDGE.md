@@ -1,6 +1,6 @@
-# From quantum reference frames to fixed-span phase readout
+# From quantum reference frames to phase readout
 
-A batch of qubits encodes one sign in its equatorial phase. A finite quantum reference sets the phase origin shared by the batch. The receiver has both systems and can compare them using operations that conserve their total charge. This project asks how frequently that comparison is wrong or inconclusive when the batch grows and the reference stays the same size.
+A batch of qubits encodes one sign in its equatorial phase. A finite quantum reference sets the phase origin shared by the batch. The receiver has both systems and can compare them using operations that conserve their total charge. This project asks how frequently that comparison is wrong or inconclusive as the batch grows, both for a fixed reference and for one that grows with the batch.
 
 The educational anchor is Stephen D. Bartlett, Terry Rudolph, and Robert W. Spekkens, *Reference frames, superselection rules, and quantum information*, **Reviews of Modern Physics 79**, 555–609 (2007). The section locators below refer to the published text, available in the open v3 copy. [Journal article](https://doi.org/10.1103/RevModPhys.79.555) · [Open full text](https://arxiv.org/pdf/quant-ph/0610030v3)
 
@@ -36,3 +36,10 @@ The review supplies the symmetry framework, the relational interpretation and th
 Keep the common phase average from Section II.B of the review. Now use four signals and a reference on charges zero through four. The total charge runs from zero to eight. A disposable receiver can spend the smaller parity contribution separately in each block. A preserving receiver must also reproduce the original charge probabilities at every successful shift. That requirement couples the blocks.
 
 The [equal-growth calculation](../science/diagonal.md) starts with this same distinction. As both resources grow, the number of differences grows too. The useful polynomial now lives on the whole grid of integer charges. Check how the bound on its values applies to every token, even though one particular token supplies the matching construction.
+## From charge probabilities to physical groups
+
+Sections II.B–C and IV.A of the review distinguish a common change of phase origin from independent changes on separate systems. Apply that distinction to a source preparing several blocks. A product of two aligned blocks can carry coherence across charges. For each total charge, the two ways of splitting that charge between the blocks can still interfere.
+
+The charge probabilities of product blocks convolve, so their generating polynomials multiply. This gives the source a concrete design task. Factor the desired reference polynomial into small pieces, each with nonnegative coefficients. If a quadratic has a negative middle coefficient, no two-qubit state can have that list of charge probabilities. The [nine-qubit example](WORKED_EXAMPLE.md#why-combine-two-factors) shows how a second quadratic lets a four-qubit state realize the combined factor.
+
+The review explains the symmetry and the meaning of a physical reference. The [preparation threshold](../science/preparation-depth.md) uses those ideas to separate the largest group needed at the source from the receiver's ability to process all charges. The [root distribution](../science/root-distribution.md) explains why other choices of the reference cannot evade the threshold.

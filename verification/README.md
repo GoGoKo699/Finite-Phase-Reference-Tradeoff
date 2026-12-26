@@ -38,3 +38,24 @@ The final rows of the two-qubit endpoint check use `N` for the number of signal 
 | Limit | 0.500000000 | 0.857348165 | 0.967882898 |
 
 The analytic arguments establish optimality over continuous families and justify the fixed-span limits. The finite checks exercise their formulas and feasible constructions.
+## Reference preparation at a fixed signal ratio
+
+Run the standard-library check from the repository root.
+
+```sh
+python3 verification/check_depth.py
+```
+
+The script checks the [proportional growth proof](../science/proportional-growth.md) on 1,819 integer grids with reference sizes from 1 to 34 and signal counts from one to four times the reference size. It constructs the signed sector overlaps directly and checks the normalization, endpoint, squared norm, difference equation and dual pairing for every monomial reference. The diagonal cases also check the cost of balanced independent qubits.
+
+For the [nine-qubit example](../learning/WORKED_EXAMPLE.md#why-combine-two-factors) it verifies the exact signed determinant and abstention. It prints the four block profiles. For 112 size and ratio choices, a tridiagonal determinant recurrence and bisection recover the positive Gegenbauer roots. After [grouping the factors](../science/preparation-depth.md), the script checks nonnegativity and compares the convolution of block probabilities against the direct binomial profile to absolute tolerance $`10^{-12}`$ per charge.
+
+For 2,000 qubits, counting roots above $`1/\sqrt2`$ gives the fraction assigned to four-qubit blocks. The comparison uses numerical integration of the [limiting density](../science/root-distribution.md) and a tolerance of 0.003 in qubit fraction for these five examples. This is a finite-size diagnostic. The analytic convergence proof does not assume a rate.
+
+| Signals | Fraction in quartets | Limiting fraction |
+| ---: | ---: | ---: |
+| 2,000 | 0.350 | 0.350959 |
+| 3,000 | 0.168 | 0.168877 |
+| 4,000 | 0.048 | 0.048328 |
+| 4,829 | 0 | 0 |
+| 6,000 | 0 | 0 |

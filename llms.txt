@@ -18,19 +18,28 @@ access and may report either sign or an inconclusive flag.
   science/exact-return.md
 - Equal signal count and span, zero-error discrete polynomial bounds and the
   optimized return comparison: science/diagonal.md
+- Proportional signal count and span (N=ceil(gamma M), gamma >= 1),
+  including the square-root factor in abstention: science/proportional-growth.md
+- Entanglement depth of the M-qubit reference, two- and four-qubit block
+  construction, and equal-size exact return: science/preparation-depth.md
+- Why all optimal-rate pure profiles share a limiting distribution of
+  transformed roots and how it determines the quartet fraction:
+  science/root-distribution.md
 - Attribution and nearby tasks: references/RELATED_WORK.md
 - Citation metadata: references/references.bib
 
 ## Reader routes
 
 - Understand the mechanism: read README.md and science/model.md.
-  Then follow learning/WORKED_EXAMPLE.md through a four-signal example.
+  Then follow learning/WORKED_EXAMPLE.md through four-signal readout and
+  nine-qubit reference preparation.
 - Study the project: use learning/BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md and
   learning/MILESTONES.md. The latter is the shared M01–M30 understanding map.
 - Inspect a theorem: begin with the model, then follow the relevant science
   page. Follow the linked return construction for the equal-growth upper bound.
 - Reproduce finite ingredients: follow verification/README.md and run
-  python3 verification/check_tradeoff.py and python3 verification/check_diagonal.py.
+  python3 verification/check_tradeoff.py, python3 verification/check_diagonal.py
+  and python3 verification/check_depth.py.
 
 ## Scientific distinctions
 
@@ -38,6 +47,9 @@ access and may report either sign or an inconclusive flag.
   Independent phase averages change the supplied states.
 - M is the integer charge span. The Gaussian frontier fixes M. The separate
   diagonal result takes M=N. The reference probabilities can depend on N.
+- Entanglement depth limits the input reference preparation only. The
+  receiver can still measure the registers jointly. The growing-register
+  depth threshold for exact return is established only for equal sizes.
 - Wrong-label and inconclusive probabilities are unconditional per attempt.
 - The disposable receiver can record total charge. A returned reference
   requires coherence between charge levels on the conclusive branch.

@@ -48,6 +48,6 @@ At $`M=0`$ the two inputs are collinear in each sector. A mandatory answer has e
 3. [Two-qubit reference](two-qubit-reference.md) compares the entangled and separable preparations.
 4. [Exact return](exact-return.md) constructs the preserving instrument and gives the obstruction for receivers that allow wrong answers.
 5. [Equal signal count and span](diagonal.md) treats the zero-error case $`M=N`$. Here the polynomial degree grows along with the charge grid.
+6. [Proportional growth](proportional-growth.md) sets $`N=\lceil\gamma M\rceil`$, $`\gamma\ge1`$. The [preparation threshold](preparation-depth.md) then prices the largest entangled block of an $`M`$-qubit reference. Each qubit has charges zero and one. The source can prepare different blocks but must align all of them to the signals. The [converse](root-distribution.md) permits any charge-conserving joint receiver.
 
 Perfect alignment within a batch is an input promise. An unobserved relative offset with positive continuous density on an interval makes the two sector mixtures have identical support. This follows from linear independence of the distinct charge frequencies on the interval. Such a model has no conclusive zero-error outcomes.
-
